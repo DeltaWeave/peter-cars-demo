@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f7f4ed">
+<title>Sell your car 2 Peter | Sell your car, simply.</title>
+<link rel="stylesheet" href="style.css"><script src="data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<div class="preview-bar"><span>Design preview — use example details only.</span><a href="admin/">Open Peter's enquiry inbox ↗</a></div>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand" aria-label="Sell Your Car 2 Peter home"><span class="brand-top">SELL YOUR CAR</span><span class="brand-main"><span>2</span> Peter<i>.</i></span></a>
+    <nav aria-label="Main navigation"><a href="#how">How it works</a><a href="#about">Why Peter?</a><a href="#questions">Questions</a></nav>
+    <a class="header-contact" href="https://www.facebook.com/profile.php?id=61550815576171" target="_blank" rel="noopener noreferrer">Message Peter <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main>
+  <section class="wrap hero">
+    <div class="hero-copy">
+      <p class="intro-label"><span></span> Independent car buyer</p>
+      <h1>Selling your car?<br>Let's talk <em>price.</em></h1>
+      <p class="lead">I'm Peter. I buy cars directly, without the hassle of advertising them yourself. Already had a quote? Before you accept it, let me see what I can offer.</p>
+      <a class="inline-link" href="#enquiry" data-compare>I've already had an offer <span aria-hidden="true">↗</span></a>
+      <div class="personal"><span class="signature">Peter.</span><span>Sell your car 2 Peter</span></div>
+    </div>
+    <section class="form-panel" id="enquiry" aria-label="Request an offer">
+      <div class="form-top"><span id="step-tag">Your car</span><span id="step-number">1 / 3</span></div>
+      <div class="progress" aria-hidden="true"><i class="active"></i><i></i><i></i></div>
+      <form id="enquiry-form" novalidate>
+        <section class="form-stage" data-step="1">
+          <h2 tabindex="-1">What could I pay you?</h2>
+          <p class="form-intro">Let's start with the car.</p>
+          <label for="reg">Registration number</label>
+          <div class="plate"><span>UK</span><input id="reg" placeholder="DEMO 52" maxlength="12" autocomplete="off" spellcheck="false" aria-describedby="reg-error" required></div>
+          <p class="error" id="reg-error" aria-live="polite"></p>
+          <label for="miles">Approximate mileage</label>
+          <div class="unit"><input id="miles" placeholder="e.g. 45,000" maxlength="9" inputmode="numeric" autocomplete="off" aria-describedby="miles-error" required><span>miles</span></div>
+          <p class="error" id="miles-error" aria-live="polite"></p>
+          <label class="check"><input type="checkbox" id="has-offer"> I've already had a quote elsewhere</label>
+          <button class="button primary" type="button" data-next>Let's see what it's worth <span aria-hidden="true">→</span></button>
+          <button class="sample-button" id="sample" type="button">Use example car details</button>
+        </section>
+        <section class="form-stage" data-step="2" hidden>
+          <h2 tabindex="-1">A little more about it.</h2>
+          <p class="summary-line" id="car-summary"></p>
+          <label for="condition">Overall condition</label>
+          <select id="condition" aria-describedby="condition-error"><option value="">Choose condition</option><option>Excellent</option><option>Good</option><option>Fair</option><option>Needs work</option></select>
+          <p class="error" id="condition-error" aria-live="polite"></p>
+          <label for="service">Service history</label>
+          <select id="service"><option>Not specified</option><option>Full</option><option>Partial</option><option>None / unsure</option></select>
+          <label class="check"><input type="checkbox" id="compare-toggle"> I have an existing offer to compare</label>
+          <div id="compare-fields" hidden><label for="existing">Existing offer (optional)</label><div class="unit money"><span>£</span><input id="existing" placeholder="9,500" inputmode="decimal" maxlength="12" autocomplete="off" aria-describedby="existing-error"></div><p class="error" id="existing-error" aria-live="polite"></p></div>
+          <div class="actions"><button type="button" class="button secondary" data-back>← Back</button><button type="button" class="button primary" data-next>Continue <span>→</span></button></div>
+        </section>
+        <section class="form-stage" data-step="3" hidden>
+          <h2 tabindex="-1">Let's get in touch.</h2>
+          <dl class="review" id="review"></dl>
+          <label for="preferred">How would you prefer to be contacted?</label>
+          <select id="preferred"><option>Phone</option><option>Email</option></select>
+          <label for="contact" id="contact-label">Example phone number</label>
+          <input id="contact" value="07700 900125" readonly>
+          <p class="hint">This preview uses sample contact information. Please do not enter real customer information.</p>
+          <div class="actions"><button type="button" class="button secondary" data-back>← Back</button><button type="submit" class="button primary">Request my offer <span>→</span></button></div>
+        </section>
+        <section class="form-stage confirmation" data-step="4" hidden>
+          <div class="confirm-mark">✓</div>
+          <h2 tabindex="-1">Thanks for getting in touch.</h2>
+          <p class="form-intro" id="confirm-text"></p>
+          <div id="confirm-ref" class="summary-line"></div>
+          <p class="hint">No real enquiry has been sent, and no automatic price has been calculated.</p>
+          <a class="button primary" href="admin/">View enquiry in demo inbox <span>→</span></a>
+          <button class="sample-button" type="button" id="restart">Try another example</button>
+        </section>
+      </form>
+      <p class="form-foot">An offer to consider. The decision is yours.</p>
+    </section>
+  </section>
+  <section class="wrap process" id="how">
+    <div class="process-heading"><h2>Sell without the runaround.</h2><p>Three simple steps.</p></div>
+    <div class="process-steps">
+      <article><span class="number">1.</span><div><h3>Tell me about your car</h3><p>Registration, mileage and a few details about its condition.</p></div></article>
+      <article><span class="number">2.</span><div><h3>I'll review your details</h3><p>Tell me what you've already been offered, if you have a quote.</p></div></article>
+      <article><span class="number">3.</span><div><h3>It's your call</h3><p>Compare the offer and decide whether you'd like to go ahead.</p></div></article>
+    </div>
+  </section>
+  <section class="story" id="about">
+    <div class="wrap story-inner">
+      <div class="story-image"><img src="../v3/assets/key-handover.jpg" width="1100" height="440" alt="Illustrative photograph of car keys being handed over"></div>
+      <div class="story-copy"><h2>One more conversation before you sell.</h2><p>Not a marketplace. Not a place to list your car. Just a direct conversation with an independent car buyer.</p><p>If you've already been quoted elsewhere, give me the opportunity to look at your car and your existing offer. It might be worth another conversation.</p><a href="#enquiry" class="text-button" data-compare>See if I can improve your offer <span>→</span></a></div>
+    </div>
+  </section>
+  <section class="wrap faq" id="questions">
+    <div><h2>Good to know.</h2><p>If you have a question that isn't covered here, <a href="https://www.facebook.com/profile.php?id=61550815576171" target="_blank" rel="noopener noreferrer">send me a message.</a></p></div>
+    <div class="faq-list">
+      <details><summary>Can you beat the offer I've already received?</summary><p>Share the amount you've been offered along with the car's details. Peter can consider it when reviewing your enquiry. There is no guaranteed price match or uplift.</p></details>
+      <details><summary>Is the offer instant?</summary><p>The proposed service is based on a personal review rather than an automated valuation. The website gathers your details so Peter can get back to you.</p></details>
+      <details><summary>Do I have to go ahead?</summary><p>No. Consider the price first and decide whether you want to proceed.</p></details>
+      <details><summary>What if my car has some damage?</summary><p>Choose the condition that best describes your car. You can discuss any specific issues with Peter as part of the review.</p></details>
+    </div>
+  </section>
+  <section class="closing"><div class="wrap closing-inner"><h2>Before you say yes, <em>ask Peter.</em></h2><a class="button primary" href="#enquiry">Get my offer <span>→</span></a></div></section>
+</main>
+<footer><div class="wrap footer-inner"><a href="#top" class="brand"><span class="brand-top">SELL YOUR CAR</span><span class="brand-main"><span>2</span> Peter<i>.</i></span></a><p>Independent car buying<br><a href="mailto:info@sellyourcar2peter.com">info@sellyourcar2peter.com</a></p><a href="https://www.facebook.com/profile.php?id=61550815576171" target="_blank" rel="noopener noreferrer">Facebook ↗</a><small>Design preview</small></div></footer>
+</body></html>
